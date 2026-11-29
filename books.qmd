@@ -25,6 +25,7 @@ An index of books and blogs mentioned — directly or indirectly — across the 
 | *The Psychology of Money* | Morgan Housel | [Buffer of Patience](posts/2026-06-14-buffer-of-patience/index.qmd) |
 | *The Truth* | Terry Pratchett | [Relying on Side Effects](posts/2026-05-31-relying-on-side-effects/index.qmd) |
 | *Thinking, Fast and Slow* | Daniel Kahneman | [Tortured Neighbours Association](posts/2026-03-15-tortured-neighbours-association/index.qmd) |
+| *World Without End* | Ken Follett | [How Little They Knew](posts/2026-11-29-pest/index.qmd) |
 
 ## Blogs
 

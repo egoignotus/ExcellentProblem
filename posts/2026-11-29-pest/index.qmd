@@ -1,0 +1,46 @@
+---
+title: "How Little They Knew"
+author: "Aleksandra"
+date: "2026-11-29"
+categories: [microbiology, history]
+description: "There are rare situations in which, compared with my kids, I enjoy my position as an adult."
+title-block-banner: true
+books:
+  - title: "World Without End"
+    author: "Ken Follett"
+---
+
+_in memory of Juan_
+
+<p style="text-align:center; letter-spacing:1em;">∗ ∗ ∗</p>
+
+There are rare situations in which, compared with my kids, I enjoy my position as an adult. Listening to a history podcast without the prospect of an exam to pass is one of these occasions. And the story of the medieval plague unfolded for me like a perfect crime story, with a sneaky murderer who was never caught.
+
+To be on the same page: the plague, also spelled the Black Death, was a recurrent disease that is estimated to have halved the European population in the first half of the fourteenth century. I myself knew about the plague more from my microbiology past than from history classes, so when I heard the vivid account of what life in Europe could have looked like during the plague pandemic[^1], my first reaction was: how little they knew. 
+
+How little they knew, in contrast to how much more we know now. Punishment for sins was considered the main reason for the pandemic – still, the medics of the time were looking for a more down-to-earth, or even down-to-body, manifestation of the disease. Humoral theory was at the time the state-of-the-art theory for “understanding” diseases. The medics were taught that a healthy body keeps four fluids, humours, in equilibrium: blood, phlegm, yellow bile and black bile. Perturbation of this equilibrium leads to disease. This is the ancient theory, incorporated into medicine by Hippocrates, which had no support in reality. Moreover, attempts to release excess humour did not improve patients’ conditions. Still, it is a good story. Neat, consistent, believable. It makes me think about something I heard recently in the context of AI: “how easy we are to believe the things that are believable” [^2]. We do and we always have. 
+
+The true reason for the plague was not bad deeds, but a bacterium. _Yersinia pestis_ was the name of the invisible murderer. But the discovery of microorganisms as disease-causing agents is only a revelation of the last few centuries [^3]. In the fourteenth century, there was not even the notion that some creature invisible to the naked eye might make you sick. 
+
+Despite not knowing the causal agent or understanding the infection mechanisms, people intuitively avoided contact with the sick, and sick people were isolated. The word “quarantine” comes from forty days, which was the isolation period for a ship’s crew and passengers arriving in Europe at the time of the black death epidemic. Point for the Middle Ages. Ken Follett’s historical novel “World without End” has a vivid description of a plague ward run by nuns in a fictional Kingsbridge. My favorite part was when one of the nuns, Caris, started to cover her mouth and nose when in contact with sick people. She also regularly washed her hands. Progressive? Far from it. She was suspected of spreading “Islamic heresy” instead.
+
+One of the features that made the plague so successful was that the disease onset was delayed. So, when a healthy John came in contact with a sick Mary, he did not develop any symptoms for a few days. For those few days, he was just living his regular life, and by chance was spreading the disease to other people. This sneaky characteristic also makes many bacteria successful nowadays, and will continue to make them successful in the future. 
+
+The podcast episode I listened to revealed to me the particularly ironic role of priests and notaries as super-spreaders. These two were the most sought-after servicemen for dying people. Ultimately, they were even better servicemen for _Yersinia_. Imagine how busy these two gentlemen were at the peak of the disease: they visited many sick people, touched them or leaned in close to hear a barely speaking person’s confession or last will. And then they went to another house, and another, and another. The next day, the same. By the time they developed their first symptoms, they had vastly broadened the extend of the disease.
+
+Fast forward: the first effective treatment for bacterial diseases came almost 600 years later. With the discovery and(!) mass production of antibiotics, bacterial ailments became curable with a few pills. So it seems like we finally got the ending we wanted, for bacterial diseases at least[^4].
+
+How little they knew, and how long it took to effectively target bacterial diseases. 
+
+To be cynical, humanity needed 600 years to cure the disease that is caused by cells that are completely different from ours[^5]. The whole idea behind antibiotics relies on targeting those different cells. Anti-bios, against life. The other life. 
+
+Nowadays, a prominent disease is caused by our own cells, by their uncontrolled growth. Effective targeting of our own cells is much harder because it needs a better strategy than mindlessly killing “the other cells”. Because this is difficult, the two dominant [^6] cancer treatment options in the twenty-first century remain non-selective targeting of growth (aka chemotherapy) and slaughter (aka organ excision). Seriously? Where is there room for healing in these treatments? Will someone from the future, studying what the cancer treatment options were in the twenty-first century, smile and think: how little they knew?
+
+Thank you for reading.
+
+[^1]: [historical podcast, in polish](https://www.youtube.com/watch?v=Y5FAwZX13wA)
+[^2]: said by Jacob Collier in an interview with Hank Green [link](https://www.youtube.com/watch?v=Q0_W4SWHeWY). A post on Jacob’s exceptional musicality is [here](https://excellentproblem.com/posts/2026-10-25-jacobs-guitar/).
+[^3]: Specifically, from the late nineteenth century; microbiology as a discipline is dated back to ~experiments of Louis Pasteur.
+[^4]: Today I won’t be talking about antibiotic resistance, but I have to mention it by name in this footnote. 
+[^5]: Biology 101: bacterial cells have no nucleus, whereas animal/plant/fungal cells do.
+[^6]: Dominant is a key word here: I am putting emphasis on the fact that the most common options are generic. 
