@@ -4,6 +4,7 @@ author: "Aleksandra"
 date: "2026-11-29"
 categories: [microbiology, history]
 description: "There are rare situations in which, compared with my kids, I enjoy my position as an adult."
+image: "thumb.jpg"
 title-block-banner: true
 books:
   - title: "World Without End"
@@ -39,8 +40,13 @@ Nowadays, a prominent disease is caused by our own cells, by their uncontrolled 
 Thank you for reading.
 
 [^1]: [historical podcast, in polish](https://www.youtube.com/watch?v=Y5FAwZX13wA)
+
 [^2]: said by Jacob Collier in an interview with Hank Green [link](https://www.youtube.com/watch?v=Q0_W4SWHeWY). A post on Jacob’s exceptional musicality is [here](https://excellentproblem.com/posts/2026-10-25-jacobs-guitar/).
+
 [^3]: Specifically, from the late nineteenth century; microbiology as a discipline is dated back to ~experiments of Louis Pasteur.
+
 [^4]: Today I won’t be talking about antibiotic resistance, but I have to mention it by name in this footnote. 
+
 [^5]: Biology 101: bacterial cells have no nucleus, whereas animal/plant/fungal cells do.
-[^6]: Dominant is a key word here: I am putting emphasis on the fact that the most common options are generic. 
+
+[^6]: "Dominant" is a key word here: I am putting emphasis on the fact that the most common options are generic. 
